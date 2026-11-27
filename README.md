@@ -106,5 +106,5 @@ Use machine learning to predict future performance.
 Add player similarity analysis for scouting.
 Create a web-based dashboard for interactive exploration.
 👤 Author
-Your Name
+Hamza
 Football Player Performance Analytics Project
